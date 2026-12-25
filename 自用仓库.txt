@@ -3,7 +3,7 @@
     "urls": [
         {
             "name": "🐯牛虎 ┃ 豆瓣热播 [在线]",
-            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/loveIsJs/tvbox/publish/1.json"
         },
         {
             "name": "🐼肥猫线路 ┃ 官方主力 [在线]",
