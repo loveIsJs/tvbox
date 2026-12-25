@@ -1,5 +1,5 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261224/OvPt/0X0/easy12.24.png;md5;94bba166d29354153151b3eabc16e3ea",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/loveIsJs/tvbox/publish/jar/easy12.24.png;md5;94bba166d29354153151b3eabc16e3ea",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/loveIsJs/tvbox/publish/logo.png",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
