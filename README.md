@@ -54,9 +54,9 @@ https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.jso
 <details>
 <summary>🌐 备用加速节点与 GitHub 原始直连（主线超时或海外网络请点此展开）</summary>
 
-* **备用加速线路（ghfast 节点）**（[`1.json`](./1.json)）：
+* **备用加速线路（wget.la 节点）**（[`1.json`](./1.json)）：
   ```text
-  https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json
+  https://wget.la/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json
   ```
 
 * **GitHub 原始直连（无加速前缀，适合海外网络或透明代理）**：
@@ -94,16 +94,16 @@ https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.jso
 
 ## 📊 接口构成
 
-基于 `EasyTV`（`easy12.25-2.png`）纯单 Spider 原生 DEX 底座（0 外挂 Jar），从全网 **200+** 存活单仓、**2,000+** 候选站源中自动测活、去重与剔除死链后组装而成：
+基于 `EasyTV`（`easy12.26.png`）纯单 Spider 原生 DEX 底座（0 外挂 Jar），从全网 **200+** 存活单仓、**2,000+** 候选站源中自动测活、去重与剔除死链后组装而成：
 
 | 模块 | 当前规格 | 核心说明 |
 | :--- | :--- | :--- |
 | **点播站源** | **198 站**（177 可搜 / 145 聚搜） | 在线免登 **98** + 4K 网盘 **39** + 无广告 CMS 采集 **22** + 特色专区 **39** |
 | **首屏排位** | **豆瓣开屏 + 配置中心 + 旗舰在线连环阵** | `#0 豆瓣热播`、`#1 配置中心`、`#2 厂长影视` + 优质免登秒播旗舰矩阵 |
-| **Spider 核心** | **`easy12.25-2.png` 官方直连 CDN（0 外挂 Jar）** | 腾讯云 EdgeOne 官方极速直连 CDN（附 `;md5;` 指纹），本地与仓库高可用双轨备份，免疫反代屏蔽 |
+| **Spider 核心** | **`easy12.26.png` 官方直连 CDN（0 外挂 Jar）** | 腾讯云 EdgeOne 官方极速直连 CDN（附 `;md5;` 指纹），本地与仓库高可用双轨备份，免疫反代屏蔽 |
 | **外部脚本库** | **`JS / PY / JSON` 规则全量自托管镜像** | 同步自托管镜像全部官方脚本与课堂规则，彻底消除外部域名单点失效 |
 | **电视直播** | **14 路直播列表** / [`live.txt`](./live.txt) 1,999 流 | 含 **9 路实测可用公网直播** + 5 路本地飞羊（`127.0.0.1:35457`），带 EPG/台标 |
-| **视频解析** | **13 路** | 首位通用 `Web` 聚合 + **14 路测速优选解析**（已自动过滤失效 `type: 1` 接口） |
+| **视频解析** | **15 路** | 首位通用 `Web` 聚合 + **14 路测速优选解析**（已自动过滤失效 `type: 1` 接口） |
 | **观影配套** | **弹幕 + 去广告 + DoH** | 原生 `9978` 实时弹幕、**6 条**去广告切片规则、**7 组**抗污染 DoH |
 | **工程兼容** | **零重复 Key · 零相对路径 · 全 ASCII URL** | `dupK=0`、`rel=0`、`nonAsc=0`，老旧盒子 OkHttp 稳定加载不崩溃 |
 
@@ -149,14 +149,14 @@ flowchart LR
 | **FongMi 影视 (蜂蜜)** | `v5.9.9` | 开源口碑首选，原生 TV 架构、流畅且支持杜比 | [32位通用](https://gh-proxy.org/https://github.com/FongMi/Release/releases/download/5.9.9/leanback-armeabi_v7a.apk) ｜ [64位](https://gh-proxy.org/https://github.com/FongMi/Release/releases/download/5.9.9/leanback-arm64_v8a.apk) ｜ [夸克](https://pan.quark.cn/s/b55be5547a68) ｜ [UC](https://drive.uc.cn/s/f8e067cede5f4?public=1) |
 | **TVBox Takagen99** | `20260227` | 轻量低内存，老旧安卓盒子兼容性好 | [32位通用](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/TVBox/TVBox_takagen99_20260227-1116-armeabi-generic-java.apk) ｜ [64位](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/TVBox/TVBox_takagen99_20260227-1116-arm64-generic-java.apk) |
 | **月光宝盒 Max** | `20260926` | 界面美观，支持单仓/多仓切换 | [APK直链](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E6%9C%88%E5%85%89%E5%AE%9D%E7%9B%92/%E6%9C%88%E5%85%89%E5%AE%9D%E7%9B%92Max1017.apk) ｜ [夸克](https://pan.quark.cn/s/a2c78537f5df) ｜ [UC](https://drive.uc.cn/s/a993aa79c6984?public=1) |
-| **影视仓 原版 TV** | `v6.2.14` | 原生支持多仓与 `tv8.json` 聚合切换 | [32位通用](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93/%E5%BD%B1%E8%A7%86%E4%BB%93-TV6.2.14-32%E4%BD%8D.apk) ｜ [64位](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93/%E5%BD%B1%E8%A7%86%E4%BB%93-TV6.2.14-64%E4%BD%8D.apk) ｜ [百度(a6g7)](https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7) ｜ [夸克](https://pan.quark.cn/s/61d324167c07#/list/share) |
+| **影视仓 原版 TV** | `v6.2.19` | 原生支持多仓与 `tv8.json` 聚合切换 | [32位通用](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93/%E5%BD%B1%E8%A7%86%E4%BB%93-TV6.2.19-32%E4%BD%8D-armv7.apk) ｜ [64位](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93/%E5%BD%B1%E8%A7%86%E4%BB%93-TV6.2.19-64%E4%BD%8D-arm64_opt.apk) ｜ [百度(a6g7)](https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7) ｜ [夸克](https://pan.quark.cn/s/61d324167c07#/list/share) |
 
 ### 📱 手机 / 平板端
 
 | 播放器 | 推荐版本 | 特点 | 下载地址 |
 | :--- | :---: | :--- | :--- |
 | **FongMi 影视 手机版** | `v5.9.9` | 触控手势、画中画与一键投屏体验最佳 | [64位](https://gh-proxy.org/https://github.com/FongMi/Release/releases/download/5.9.9/mobile-arm64_v8a.apk) ｜ [32位](https://gh-proxy.org/https://github.com/FongMi/Release/releases/download/5.9.9/mobile-armeabi_v7a.apk) ｜ [夸克](https://pan.quark.cn/s/b55be5547a68) ｜ [UC](https://drive.uc.cn/s/f8e067cede5f4?public=1) |
-| **影视仓 手机平板优化版** | `v3.3.1` | 适配手机/平板横竖屏，支持多仓管理 | [APK直链](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93/%E5%BD%B1%E8%A7%86%E4%BB%93%E6%89%8B%E6%9C%BA%E7%89%88_3.3.1_360.apk) ｜ [百度(a6g7)](https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7) |
+| **影视仓 手机平板优化版** | `v3.3.19` | 适配手机/平板横竖屏，支持多仓管理 | [APK直链](https://gh-proxy.org/https://raw.githubusercontent.com/youhunwl/TVAPP/main/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E4%BB%93/%E5%BD%B1%E8%A7%86%E4%BB%93-Mobile3.3.19-64%E4%BD%8D-arm64_opt.apk) ｜ [百度(a6g7)](https://pan.baidu.com/s/11RcWwauUQiWt_Ids_zs5Qw?pwd=a6g7) |
 
 ---
 
@@ -181,7 +181,7 @@ flowchart LR
 
 **Q3：提示“无法获取配置 / 下载超时”怎么办？**
 * 运营商偶发污染 DNS 时，可将电视 Wi-Fi 的 DNS 改为 `223.5.5.5` 或 `119.29.29.29`；
-* 也可切换为备用加速线路（ghfast 节点）：`https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json`。
+* 也可切换为备用加速线路（wget.la 节点）：`https://wget.la/https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json`。
 
 **Q4：找不到极冷门老剧怎么办？**
 * 默认全站已有 **145** 个开启聚搜的站点；如前排未命中，可继续向下滚动或直接启用排在后面的 **CMS 采集专区（暴风 / 红牛 / 量子 / 非凡等）**，或切至多仓列表 [`自用仓库.txt`](./自用仓库.txt) 中的其他线路补充。
